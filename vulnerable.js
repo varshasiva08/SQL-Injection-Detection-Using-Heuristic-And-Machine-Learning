@@ -11,7 +11,7 @@ app.use(express.urlencoded({ extended: true }));
 const db = mysql.createConnection({
   host: 'localhost',      // MySQL server is running 
   user: 'root',           // Default XAMPP MySQL user
-  password: 'svarsha08112005',           // XAMPP has no password set no null
+  password: 'addpassword'// XAMPP has no password set no null
   database: 'login_demo'  // login_demo is database created using XAMPP
 });
 
